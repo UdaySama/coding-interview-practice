@@ -1,0 +1,1 @@
+print(int('42') + int(3.6), round(2.5), round(3.5))
